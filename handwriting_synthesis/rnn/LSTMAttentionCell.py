@@ -19,7 +19,8 @@ LSTMAttentionCellState = namedtuple(
 )
 
 
-class LSTMAttentionCell(tfcompat.nn.rnn_cell.RNNCell):
+#class LSTMAttentionCell(tfcompat.nn.rnn_cell.RNNCell):
+class LSTMAttentionCell(tf.keras.layers.Layer):
     def __init__(
             self,
             lstm_size,
